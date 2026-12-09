@@ -98,6 +98,22 @@ Key project areas included:
 
 ---
 
+## 📂 Featured Projects
+
+| Project | What it covers |
+|---|---|
+| [Azure Projects](https://github.com/shijithpulikkal/Azure_projects) | 5 end-to-end Azure e-commerce projects: batch & streaming pipelines, dimensional warehouse, demand forecasting, data governance |
+| [Google Cloud Projects](https://github.com/shijithpulikkal/GoogleCloud_projects) | 5 GCP projects: BigQuery FinOps, real-time fraud detection, Kerala livability score, experimentation platform, NL-to-SQL agent |
+| [Snowflake Projects](https://github.com/shijithpulikkal/Snowflake_projects) | 5 hands-on Snowflake projects: streaming, ML, cost optimization, dbt and governance |
+| [Power BI Enterprise Deployment & Governance](https://github.com/shijithpulikkal/powerbi-enterprise-deployment-governance) | Deployment pipelines, dynamic RLS/OLS, Apps distribution and REST API/PowerShell automation |
+| [CodingFactory](https://github.com/shijithpulikkal/CodingFactory) | 15 business problems solved in SQL Server, BigQuery, Python and Power BI DAX |
+| [Exploratory Data Analysis](https://github.com/shijithpulikkal/Exploratory-Data-Analysis) | 15 EDA projects in Python across retail, healthcare, telecom, sports and more |
+| [Dashboard Samples](https://github.com/shijithpulikkal/Dashboard-Samples) | Power BI, Looker Studio, Excel and Google Sheets dashboard portfolio |
+| [Portfolio site](https://shijithpulikkal.github.io/) | Personal portfolio ([source](https://github.com/shijithpulikkal/shijithpulikkal.github.io)) |
+| [Xtract Studio website](https://www.xtractstudio.com/) | Studio website ([source](https://github.com/shijithpulikkal/xtractstudio-site)) |
+
+---
+
 ## 🌐 Portfolio & Profiles
 
 🌍 Website: https://www.xtractstudio.com/
